@@ -1,0 +1,10 @@
+---
+- name: Configure Web Servers Using Ansible Roles
+  hosts: dev
+  connection: ssh
+  become: yes
+
+  roles:
+    - teja
+    - sonu
+    - ammu
