@@ -1,0 +1,18 @@
+---
+- name: Create sample web page
+  copy:
+    content: |
+      <!DOCTYPE html>
+      <html>
+      <head>
+          <title>Ansible Web Server</title>
+      </head>
+      <body>
+          <h1>Welcome to Ansible Automated Web Server Deployment!</h1>
+          <p>Successfully deployed using AWS EC2 and Ansible Roles.</p>
+      </body>
+      </html>
+    dest: /var/www/html/index.html
+    owner: root
+    group: root
+    mode: '0644'
