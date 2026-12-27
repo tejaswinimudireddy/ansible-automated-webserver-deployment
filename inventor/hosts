@@ -1,0 +1,9 @@
+[dev]
+SLAVE_SERVER_1 ansible_host=YOUR_SLAVE_PUBLIC_IP ansible_user=ec2-user
+
+# Add more slave servers if required
+# SLAVE_SERVER_2 ansible_host=YOUR_SECOND_SLAVE_IP ansible_user=ec2-user
+
+[dev:vars]
+ansible_connection=ssh
+ansible_python_interpreter=/usr/bin/python3
