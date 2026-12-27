@@ -1,0 +1,16 @@
+---
+- name: Ensure Apache service is running
+  service:
+    name: httpd
+    state: started
+    enabled: yes
+
+- name: Verify Apache HTTP response
+  uri:
+    url: http://localhost
+    status_code: 200
+  register: apache_response
+
+- name: Display Apache verification result
+  debug:
+    msg: "Apache web server is responding successfully!"
